@@ -77,7 +77,6 @@ scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
 pmrem.dispose();
 
 scene.add(new THREE.HemisphereLight(0xdce4df, 0x111315, 1.5));
-const key = new THREE.AreaLight ? null : null;
 const keyLight = new THREE.DirectionalLight(0xf4f4ed, 3.2); keyLight.position.set(-3,5,5); scene.add(keyLight);
 const rim = new THREE.PointLight(0xc6d2cb, 28, 12); rim.position.set(3,1,2); scene.add(rim);
 const edge = new THREE.PointLight(0x7e8981, 18, 10); edge.position.set(-3,-1,-2); scene.add(edge);
