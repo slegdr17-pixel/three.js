@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08090a">
+<meta name="description" content="ENZ-1 — precision wellness. Explore the product in an immersive 3D experience.">
+<title>ENZ-1 — Precision, in every detail.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#08090a;--ink:#f1f1ed;--muted:#858782;--line:#292b2b;--silver:#c6c9c5;--accent:#d8ded8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope, sans-serif;overflow-x:hidden}button,a{font:inherit}a{color:inherit;text-decoration:none}.grain{position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.055;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+header{height:78px;padding:0 5.5vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;position:relative;z-index:10}.wordmark{font-size:21px;font-weight:800;letter-spacing:.22em}.wordmark span{color:#9da39d}.nav{display:flex;gap:34px;color:#a6aaa5;font:10px 'DM Mono',monospace;letter-spacing:.16em;text-transform:uppercase}.nav a:hover{color:white}.header-right{font:10px 'DM Mono',monospace;color:#c7cbc6;letter-spacing:.12em}
+.hero{min-height:calc(100svh - 78px);position:relative;display:grid;grid-template-columns:42% 58%;padding:0 5.5vw;overflow:hidden;isolation:isolate}.hero:before{content:"";position:absolute;width:65vw;height:65vw;max-width:900px;max-height:900px;right:-5%;top:4%;border-radius:50%;background:radial-gradient(circle,#aeb7ad13 0%,#737d7410 30%,transparent 68%);z-index:-1}
+.copy{align-self:center;padding:60px 0 100px;z-index:2}.eyebrow,.mono{font:10px 'DM Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:#aeb4ad}.eyebrow:before{content:"";display:inline-block;width:24px;height:1px;background:#aeb4ad;vertical-align:middle;margin:0 12px 3px 0}.copy h1{font-size:clamp(54px,7.4vw,112px);line-height:.92;letter-spacing:-.085em;font-weight:500;margin:30px 0 24px}.copy h1 span{display:block;color:#aeb5ae;font-weight:300}.intro{max-width:360px;color:#9a9e98;font-size:14px;line-height:1.9;font-weight:400}.actions{display:flex;align-items:center;gap:24px;margin-top:36px}.cta{height:49px;padding:0 23px;border:1px solid #e8ebe4;background:#e8ebe4;color:#101210;display:inline-flex;align-items:center;gap:24px;font:10px 'DM Mono',monospace;letter-spacing:.13em;text-transform:uppercase;transition:.25s}.cta:hover{background:transparent;color:#f2f2ee}.text-link{font:10px 'DM Mono',monospace;color:#aeb4ad;letter-spacing:.13em;text-transform:uppercase}.hero-meta{position:absolute;bottom:30px;left:5.5vw;display:flex;gap:34px;color:#727771;font:9px 'DM Mono',monospace;letter-spacing:.14em;text-transform:uppercase}.stage{position:relative;min-height:620px;height:calc(100svh - 78px);max-height:900px}.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;outline:none}.stage-hint{position:absolute;right:2%;bottom:8%;font:9px 'DM Mono',monospace;color:#858b84;letter-spacing:.16em;text-transform:uppercase;pointer-events:none}.product-index{position:absolute;right:2%;top:12%;writing-mode:vertical-rl;font:9px 'DM Mono',monospace;color:#71766f;letter-spacing:.2em}.scroll-mark{position:absolute;right:0;bottom:0;width:1px;height:62px;background:linear-gradient(transparent,#c6ccc5)}
+.details{padding:110px 9vw;border-top:1px solid #ffffff12;display:grid;grid-template-columns:1fr 1fr;gap:8vw}.details h2{font-size:clamp(32px,4vw,54px);font-weight:400;letter-spacing:-.06em;line-height:1.05;margin:20px 0}.details p{color:#969b94;font-size:13px;line-height:1.9;max-width:440px}.specs{display:grid;grid-template-columns:1fr 1fr;align-content:center}.spec{padding:22px 0;border-top:1px solid var(--line)}.spec b{display:block;font-size:23px;font-weight:400;letter-spacing:-.04em}.spec span{display:block;margin-top:8px;color:#858b83;font:9px 'DM Mono',monospace;letter-spacing:.15em;text-transform:uppercase}
+footer{padding:26px 5.5vw;border-top:1px solid #ffffff12;display:flex;justify-content:space-between;color:#777d76;font:9px 'DM Mono',monospace;letter-spacing:.14em;text-transform:uppercase}
+@media(max-width:760px){header{height:65px;padding:0 6vw}.nav{display:none}.hero{grid-template-columns:1fr;padding:0 6vw;min-height:auto}.copy{padding:65px 0 0}.copy h1{font-size:clamp(60px,17vw,100px);margin:24px 0 18px}.intro{font-size:13px;max-width:310px}.actions{margin-top:25px}.stage{height:66svh;min-height:430px;max-height:620px;margin:0 -8vw}.stage-hint{right:9%;bottom:7%}.product-index{right:8%;top:7%}.hero-meta{left:6vw;bottom:18px;gap:15px;font-size:8px}.details{padding:75px 7vw;grid-template-columns:1fr;gap:35px}.specs{gap:0 25px}footer{padding:22px 6vw;font-size:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<header>
+  <a class="wordmark" href="#" aria-label="ENZ-1 home">ENZ<span>—</span>1</a>
+  <nav class="nav" aria-label="Main navigation"><a href="#philosophy">Philosophy</a><a href="#formula">The standard</a><a href="#product">Product</a></nav>
+  <div class="header-right">EST. 2026&nbsp; / &nbsp;INDIA</div>
+</header>
+<main>
+<section class="hero" id="product">
+  <div class="copy">
+    <div class="eyebrow">The new standard in daily performance</div>
+    <h1>PRECISION<span>over noise.</span></h1>
+    <p class="intro">A considered approach to everyday wellness. Purposeful formulations, uncompromising standards, and nothing you don't need.</p>
+    <div class="actions"><a class="cta" href="#formula">Discover ENZ-1 <span>↗</span></a><a class="text-link" href="#philosophy">Our philosophy</a></div>
+  </div>
+  <div class="stage" id="stage" aria-label="Interactive 3D ENZ-1 product bottle">
+    <div class="product-index">OBJECT 001 — DAILY FORMULA</div>
+    <div class="stage-hint">DRAG TO ROTATE&nbsp; · &nbsp;SCROLL TO EXPLORE</div>
+    <div class="scroll-mark"></div>
+  </div>
+  <div class="hero-meta"><span>01 / 03 — FORM & FUNCTION</span><span>DESIGNED WITH INTENT</span></div>
+</section>
+<section class="details" id="philosophy">
+  <div><div class="eyebrow">A quieter kind of confidence</div><h2>Less, but<br>considered.</h2><p>ENZ-1 is being built around a simple principle: wellness should feel clear, deliberate, and trustworthy. Every detail has a reason to exist — from the formula to the form it comes in.</p></div>
+  <div class="specs" id="formula">
+    <div class="spec"><b>01</b><span>Purpose-led formulas</span></div><div class="spec"><b>02</b><span>Transparent standards</span></div>
+    <div class="spec"><b>03</b><span>Designed for daily use</span></div><div class="spec"><b>04</b><span>No unnecessary noise</span></div>
+  </div>
+</section>
+</main>
+<footer><span>ENZ-1 — PRECISION WELLNESS</span><span>BUILT FOR THE LONG GAME © 2026</span></footer>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const host = document.querySelector('#stage');
+const scene = new THREE.Scene();
+scene.background = new THREE.Color('#08090a');
+const camera = new THREE.PerspectiveCamera(34, 1, 0.1, 100);
+camera.position.set(0, 0.25, 7.9);
+
+const renderer = new THREE.WebGLRenderer({ antialias:true, alpha:false, powerPreference:'high-performance' });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.25;
+host.appendChild(renderer.domElement);
+
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+pmrem.dispose();
+
+scene.add(new THREE.HemisphereLight(0xdce4df, 0x111315, 1.5));
+const key = new THREE.AreaLight ? null : null;
+const keyLight = new THREE.DirectionalLight(0xf4f4ed, 3.2); keyLight.position.set(-3,5,5); scene.add(keyLight);
+const rim = new THREE.PointLight(0xc6d2cb, 28, 12); rim.position.set(3,1,2); scene.add(rim);
+const edge = new THREE.PointLight(0x7e8981, 18, 10); edge.position.set(-3,-1,-2); scene.add(edge);
+
+const product = new THREE.Group(); scene.add(product);
+const bottleMat = new THREE.MeshPhysicalMaterial({ color:0x171a19, metalness:0.48, roughness:0.24, clearcoat:1, clearcoatRoughness:0.12 });
+const capMat = new THREE.MeshPhysicalMaterial({ color:0xbfc4c0, metalness:0.92, roughness:0.2, clearcoat:0.8 });
+const darkMat = new THREE.MeshStandardMaterial({ color:0x090b0a, metalness:0.55, roughness:0.3 });
+
+const profile = [
+ new THREE.Vector2(0, -1.72), new THREE.Vector2(.48,-1.72), new THREE.Vector2(.57,-1.67),
+ new THREE.Vector2(.59,-1.52), new THREE.Vector2(.59,-.2), new THREE.Vector2(.58,.55),
+ new THREE.Vector2(.55,.72), new THREE.Vector2(.43,.83), new THREE.Vector2(.29,.88),
+ new THREE.Vector2(.27,1.1), new THREE.Vector2(.27,1.2), new THREE.Vector2(0,1.2)
+];
+const body = new THREE.Mesh(new THREE.LatheGeometry(profile, 96), bottleMat); product.add(body);
+const shoulder = new THREE.Mesh(new THREE.CylinderGeometry(.29,.29,.08,64), darkMat); shoulder.position.y=1.12; product.add(shoulder);
+const neck = new THREE.Mesh(new THREE.CylinderGeometry(.255,.255,.28,64), darkMat); neck.position.y=1.28; product.add(neck);
+const cap = new THREE.Mesh(new THREE.CylinderGeometry(.29,.29,.48,96,1), capMat); cap.position.y=1.64; product.add(cap);
+const capBand = new THREE.Mesh(new THREE.CylinderGeometry(.294,.294,.035,96), darkMat); capBand.position.y=1.42; product.add(capBand);
+const capTop = new THREE.Mesh(new THREE.CylinderGeometry(.27,.29,.025,96), new THREE.MeshStandardMaterial({color:0xe1e3df,metalness:.88,roughness:.22})); capTop.position.y=1.89; product.add(capTop);
+
+function labelTexture(){
+ const c=document.createElement('canvas'); c.width=1024;c.height=1024;
+ const x=c.getContext('2d'); x.fillStyle='#171a19';x.fillRect(0,0,1024,1024);
+ x.strokeStyle='#aeb5ae';x.lineWidth=2;x.strokeRect(52,52,920,920);
+ x.fillStyle='#e6e9e4';x.textAlign='center';
+ x.font='500 46px Arial';x.fillText('PRECISION WELLNESS',512,235);
+ x.font='700 142px Arial';x.fillText('ENZ—1',512,470);
+ x.fillStyle='#aeb5ae';x.font='400 38px Arial';x.fillText('DAILY FORMULA',512,565);
+ x.fillRect(380,625,264,2);
+ x.font='400 24px Arial';x.fillText('PURPOSE  /  CLARITY  /  CONSISTENCY',512,690);
+ x.font='400 21px Arial';x.fillText('DESIGNED WITH INTENT',512,850);
+ const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return t;
+}
+const label = new THREE.Mesh(new THREE.CylinderGeometry(.592,.592,.91,96,1,true,Math.PI*-.22,Math.PI*.44), new THREE.MeshBasicMaterial({map:labelTexture(),side:THREE.DoubleSide,transparent:false}));
+label.position.y=-.45; product.add(label);
+
+const floor = new THREE.Mesh(new THREE.CircleGeometry(2.5,96), new THREE.MeshBasicMaterial({color:0x0b0e0c,transparent:true,opacity:.72}));
+floor.rotation.x=-Math.PI/2;floor.position.y=-2.15;scene.add(floor);
+const ringMat = new THREE.MeshBasicMaterial({color:0x929c93,transparent:true,opacity:.25});
+const ring = new THREE.Mesh(new THREE.TorusGeometry(1.18,.006,8,128),ringMat);ring.rotation.x=Math.PI/2;ring.position.y=-2.08;scene.add(ring);
+const particlesGeo = new THREE.BufferGeometry();
+const count=230;const positions=new Float32Array(count*3);
+for(let i=0;i<count;i++){positions[i*3]=(Math.random()-.5)*8;positions[i*3+1]=(Math.random()-.5)*6;positions[i*3+2]=(Math.random()-.5)*3-1;}
+particlesGeo.setAttribute('position',new THREE.BufferAttribute(positions,3));
+const particles=new THREE.Points(particlesGeo,new THREE.PointsMaterial({color:0xc5cec5,size:.012,transparent:true,opacity:.48}));scene.add(particles);
+
+let targetX=-.04,targetY=-.3,dragging=false,lastX=0,lastY=0;
+const pointerDown=e=>{dragging=true;lastX=e.clientX;lastY=e.clientY;renderer.domElement.setPointerCapture(e.pointerId);};
+const pointerMove=e=>{if(!dragging)return;targetY+=(e.clientX-lastX)*.008;targetX+=(e.clientY-lastY)*.004;targetX=THREE.MathUtils.clamp(targetX,-.35,.35);lastX=e.clientX;lastY=e.clientY;};
+const pointerUp=()=>{dragging=false;};
+renderer.domElement.addEventListener('pointerdown',pointerDown);
+renderer.domElement.addEventListener('pointermove',pointerMove);
+renderer.domElement.addEventListener('pointerup',pointerUp);
+renderer.domElement.addEventListener('pointercancel',pointerUp);
+
+const clock=new THREE.Clock();
+function resize(){const w=host.clientWidth,h=host.clientHeight;camera.aspect=w/h;camera.position.z=window.innerWidth<760?8.6:7.9;camera.updateProjectionMatrix();renderer.setSize(w,h,false);}
+window.addEventListener('resize',resize);resize();
+renderer.setAnimationLoop(()=>{
+ const t=clock.getElapsedTime();
+ if(!dragging)targetY+=0.0018;
+ product.rotation.y=THREE.MathUtils.lerp(product.rotation.y,targetY,.045);
+ product.rotation.x=THREE.MathUtils.lerp(product.rotation.x,targetX,.045);
+ product.position.y=Math.sin(t*.75)*.055;
+ ring.rotation.z=t*.045;particles.rotation.y=t*.012;
+ renderer.render(scene,camera);
+});
+window.addEventListener('beforeunload',()=>{renderer.dispose();});
+</script>
+</body>
+</html>
